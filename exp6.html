@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8" />
+ <title>Product Page - Simple</title>
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <header class="site-header">
+ <h1>ShopEasy</h1>
+ </header>
+ <main class="container">
+ <section class="product-card">
+ <img class="product-image" src="https://culture-circle.gumlet.io/gcp-compressed-v1/productsimages/product/82685/1565146.avif" alt="Product">
+ <h2 class="product-title">Classic Cotton T-Shirt</h2>
+ <p class="product-desc">Soft, breathable cotton. Regular fit. Available in multiple colors.</p>
+ <div class="price-row">
+ <span class="price">₹67000</span>
+ <span class="old-price">₹69000</span>
+ </div>
+ <button class="add-cart">Add to Cart</button> </section>
+ </main>
+
+<style>
+/* simple reset */
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+/* layout */
+body { background: #f7f8fb; color: #111; padding: 20px; }
+/* header (block element) */
+.site-header {
+display: block; /* block */
+background: #222;
+color: #fff;
+padding: 12px;
+text-align: center;
+margin-bottom: 18px; /* margin */
+}
+/* container */
+.container { max-width: 420px; margin: 0 auto; }
+/* product card */
+.product-card {
+background: #fff;
+border: 1px solid #e0e4ef; /* border */
+padding: 12px; /* padding */
+width: 100%; /* width */
+height: auto; /* height (auto) */
+border-radius: 6px;
+}
+/* image sizing */
+.product-image {
+width: 100%; /* width */
+height: 200px; /* height */
+object-fit: cover;
+display: block; /* block-level image */
+margin-bottom: 10px;
+border: 1px solid #ddd; /* border */ }
+/* text styling */
+.product-title {
+font-size: 18px; /* text / font */
+margin-bottom: 6px;
+}
+.product-desc {
+font-size: 14px;
+color: #444; /* color */
+margin-bottom: 10px;
+}
+/* price row */
+.price-row { margin-bottom: 12px; }
+.price {
+font-weight: 700;
+color: #0b6b3a;
+margin-right: 8px; /* margin */
+display: inline; /* inline */
+}
+.old-price {
+color: #888;
+text-decoration: line-through;
+display: inline; /* inline */
+}
+/* button */
+.add-cart {
+display: block; /* block button fills available width */
+width: 100%; /* width */
+padding: 10px; /* padding */
+background: #0066cc; /* color */
+color: #fff;
+border: none;
+border-radius: 4px; /* border radius (visual) */
+cursor: pointer;
+font-size: 16px; /* font */
+}
+/* small responsive tweak */
+@media (max-width: 20px) {
+.product-image { height: 60px; } /* height change */
+}
+</style>
+<hr>
+<h5>Name:Prateek Dalmia</h5>
+<h5>Add No:2026b01010398</h5>
+</body>
+</html>
