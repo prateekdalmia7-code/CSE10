@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>EduLearn - Online Courses</title>
+        <!-- Internal CSS -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        body {
+            background-color: #f4f7f9;
+            padding: 20px;
+        }
+        .main-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            border: 3px solid #0d56a0;
+            border-radius: 15px;
+            padding: 5px;
+        }
+        .top-header {
+            background-color: #0b2d52;
+            color: white;
+            padding: 20px;
+            border-radius: 10px 10px;
+        }
+        .top-header h1 {
+            font-size: 28px;
+        }
+
+        .tagline {
+            font-size: 13px;
+            color: #cfd8e3;
+            margin-top: 5px;
+        }
+
+        /* Navigation Bar */
+        .navbar {
+            background-color: #164980;
+            padding: 12px 20px;
+            display: flex;
+            gap: 25px;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .navbar a:hover {
+            color: #f2b01e;
+        }
+
+        /* Welcome Section */
+        .welcome-section {
+            padding: 30px 25px 15px 25px;
+        }
+
+        .welcome-section h2 {
+            color: #0b2d52;
+            font-size: 24px;
+            margin-bottom: 8px;
+        }
+
+        .welcome-section p {
+            color: #555555;
+            font-size: 15px;
+        }
+
+        /* Course Cards Layout (Flexbox) */
+        .courses-container {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            padding: 20px 25px;
+        }
+
+        /* Individual Course Card */
+        .course-card {
+            flex: 1;
+            border: 1px solid #d1d9e0;
+            border-radius: 12px;
+            padding: 15px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+        }
+
+        /* Colored Boxes for Course Images */
+        .course-img {
+            height: 85px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .blue-bg { background-color: #d9e7fa; }
+        .green-bg { background-color: #d7eee4; }
+        .purple-bg { background-color: #e6e0fa; }
+
+        .course-card h3 {
+            color: #0b2d52;
+            font-size: 17px;
+            margin-bottom: 6px;
+        }
+
+        .desc {
+            color: #666666;
+            font-size: 13px;
+            margin-bottom: 18px;
+        }
+
+        /* Price and Button Row */
+        .card-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .price {
+            color: #e65100;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        .enroll-btn {
+            background-color: #eab308;
+            color: white;
+            border: none;
+            padding: 8px 14px;
+            border-radius: 6px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .enroll-btn:hover {
+            background-color: #ca8a04;
+        }
+
+        /* Footer */
+        .bottom-footer {
+            text-align: center;
+            padding: 15px;
+            margin-top: 10px;
+            border-top: 1px solid #eeeeee;
+            color: #666666;
+            font-size: 13px;
+        }
+
+        /* Media Query for Mobile Screens */
+        @media (max-width: 700px) {
+            .courses-container {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <!-- Header / Website Logo -->
+        <header class="top-header">
+            <h1>EduLearn</h1>
+        </header>
+        <p>Learn new skills. Build a better future.</p>
+        <!-- Navigation Bar -->
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#courses">Courses</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <!-- Welcome Section -->
+        <section class="welcome-section">
+            <h2>Explore Online Courses</h2>
+            <p>Learn at your own pace with expert instructors.</p>
+        </section>
+        <!-- Course Cards Section -->
+        <section class="courses-container">
+            <!-- Card 1 -->
+            <div class="course-card">
+                <div class="course-img blue-bg">
+                </div>
+                <h3>Web Development</h3>
+                <p class="desc">HTML, CSS and JavaScript</p>
+                <div class="card-footer">
+                    <span class="price">₹4,999</span>
+                    <button class="enroll-btn">Enroll Now</button>
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="course-card">
+                <div class="course-img green-bg">
+                </div>
+                <h3>Data Science</h3>
+                <p class="desc">Python and Data Analysis</p>
+                <div class="card-footer">
+                    <span class="price">₹5,999</span>
+                    <button class="enroll-btn">Enroll Now</button>
+                </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="course-card">
+                <div class="course-img purple-bg">
+                </div>
+                <h3>Machine Learning</h3>
+                <p class="desc">AI and Predictive Models</p>
+                <div class="card-footer">
+                    <span class="price">₹6,999</span>
+                    <button class="enroll-btn">Enroll Now</button>
+                </div>
+            </div>
+
+        </section>
+        <!-- Footer -->
+        <footer class="bottom-footer">
+            <p>&copy; 2026 EduLearn Platform. All rights reserved.</p>
+            <h5>Name:Prateek Dalmia</h5>
+            <h5>Add No:2026b01010398</h5>
+        </footer>
+    </div>
+</body>
+</html>
